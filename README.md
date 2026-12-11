@@ -146,3 +146,7 @@ migrado automaticamente para o novo formato na primeira visita.
 - Mais tarde, alargar ao ensino secundário.
 - Ecrã de estatísticas por domínio.
 - Modo "exame" com temporizador.
+
+## Privacidade
+
+Nada do que crias é enviado para servidores: os dados ficam no teu browser. Política de privacidade: <https://prepara-te.monco.io/privacy.html>
